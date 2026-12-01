@@ -1,7 +1,5 @@
 SimClips (beta)
 
-Español · English
-
 Español
 
 Tus carreras de iRacing y Le Mans Ultimate, convertidas en reels listos para publicar.
